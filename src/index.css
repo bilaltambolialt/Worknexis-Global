@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background-color: #0b1120;
+  color: white;
+}
+html {
+  scroll-behavior: smooth;
+}
+@keyframes float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-20px); }
+  100% { transform: translateY(0); }
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes logoGlow {
+  0% { filter: drop-shadow(0 0 10px #6366f1); }
+  50% { filter: drop-shadow(0 0 30px #6366f1); }
+  100% { filter: drop-shadow(0 0 10px #6366f1); }
+}
+
+@keyframes float {
+  0%,100% { transform: translateY(0); }
+  50% { transform: translateY(-20px); }
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes logoGlow {
+  0%,100% { filter: drop-shadow(0 0 10px #6366f1); }
+  50% { filter: drop-shadow(0 0 35px #6366f1); }
+}
+
+.animate-float { animation: float 10s infinite; }
+.animate-fade-up { animation: fadeUp 1s forwards; }
+.animate-logo-glow { animation: logoGlow 3s infinite; }
