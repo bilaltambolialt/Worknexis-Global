@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import logo from "./assets/logo.png";
+// import logo from "./assets/logo.png"; // ❌ logo removed
 
 export default function App() {
   return (
@@ -53,16 +53,12 @@ function Particles() {
 function Navbar() {
   return (
     <nav className="fixed w-full z-50 bg-black/50 backdrop-blur border-b border-white/10">
-     <div className="w-full px-4 h-20 flex justify-between items-center">
+      <div className="w-full px-4 h-20 flex justify-between items-center">
 
-
-
-        {/* REAL BIG LOGO */}
-        <img
-          src={logo}
-          alt="Sapek AI"
-           className="h-40 w-auto max-h-30 object-contain"
-        />
+        {/* 🔥 BRAND TEXT LOGO */}
+        <h1 className="text-xl md:text-2xl font-extrabold tracking-widest bg-gradient-to-r from-indigo-400 via-purple-400 to-pink-400 bg-clip-text text-transparent drop-shadow-[0_0_10px_rgba(99,102,241,0.8)]">
+          Worknexis Global
+        </h1>
 
         <ul className="hidden md:flex gap-8 text-sm text-white/80">
           <NavLink label="Services" to="#services" />
@@ -99,12 +95,11 @@ function NavLink({ label, to }) {
 function Hero() {
   return (
     <section className="pt-32 md:pt-36 pb-20 px-6 text-center">
-      {/* BIG HERO LOGO */}
-      <img
-        src={logo}
-        alt="Sapek AI Logo"
-        className="w-60 md:w-72 mx-auto mb-6 animate-logo-glow"
-      />
+
+      {/* 🔥 BIG BRAND TEXT */}
+      <h1 className="text-3xl md:text-5xl font-extrabold tracking-widest mb-6 bg-gradient-to-r from-indigo-400 via-purple-400 to-pink-400 bg-clip-text text-transparent animate-logo-glow">
+        Worknexis Global
+      </h1>
 
       <h1 className="text-4xl md:text-6xl font-bold animate-fade-up">
         Your Vision. Our Prompts.
@@ -235,7 +230,7 @@ function About() {
       <h2 className="text-3xl font-bold mb-8">About Us</h2>
 
       <p className="text-white/70 leading-relaxed">
-        Sapek AI delivers next-generation digital solutions for MSMEs,
+        Worknexis Global delivers next-generation digital solutions for MSMEs,
         factories, and enterprises. We specialize in websites, ERP
         systems, factory management platforms, dashboards, and
         automation tools that improve efficiency and scalability.
@@ -269,13 +264,13 @@ function Footer() {
   return (
     <footer className="border-t border-white/10 py-6 text-center text-white/50 text-sm">
       <p>📧 contact@sapekai.com</p>
-      <p>📞 +91 90000 00000</p>
-      <p className="mt-2">© 2025 Sapek AI. All rights reserved.</p>
+      <p>📞 +91 9423544867</p>
+      <p className="mt-2">© 2025 Worknexis Global Pvt Ltd. All rights reserved.</p>
     </footer>
   );
 }
 
-/* ---------------- SCROLL TO TOP (MOBILE) ---------------- */
+/* ---------------- SCROLL TO TOP ---------------- */
 function ScrollToTop() {
   const [show, setShow] = useState(false);
 
