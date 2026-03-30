@@ -3,5 +3,5 @@ import react from "@vitejs/plugin-react";
 
 export default defineConfig({
   plugins: [react()],
-  base: "/sapek-ai-website/", // MUST match repo name
+   base: "/Worknexis-Global/", // MUST match repo name
 });
